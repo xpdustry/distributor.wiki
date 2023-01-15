@@ -2,6 +2,10 @@ The permission system of Distributor allows you to have a lot of control on what
 
 # Definitions
 
+## Permissible
+
+A permissible is any entity that can be assigned permissions. In our case, its either a player or a group.
+
 ## Permission
 
 A permission is a string represented of alphanumeric characters separated by dots, such as `distributor.permission`.
@@ -15,7 +19,12 @@ They can have 3 different values :
 A group allows you to group permissions together. They can be assigned to players or other groups.
 For example, you can have an `admin` group that will have moderation permissions.
 
-# Getting started
+# Managing permissions
 
-TODO
- 
+It's very simple, there are 2 main commands to do this :
+
+- `permission permissible <name> set <permission> true|false`
+> This command will set a value for the permission to the given permissible.
+
+- `permission permissible <name> unset <permission>`
+> This command will remove the permission from the given permissible.
