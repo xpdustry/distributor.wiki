@@ -29,7 +29,7 @@ Then, add Distributor plugin name in your plugin dependencies in the `plugin.jso
 ```json
 {
   "dependencies": [
-    "xpdustry-distributor-core"
+    "distributor-core"
   ]
 }
 ```
