@@ -1,18 +1,19 @@
 # Requirements
 
-Distributor requires a Mindustry server running v140 and above with at least Java 17.
+Distributor requires a Mindustry server running v142 or above with at Java 17 or above.
 
 # Initial setup
 
-1. Download Distributor, the release jars are available in the [GitHub releases](https://github.com/Xpdustry/Distributor/releases). If you want to test the latest features, you can get instead the snapshot jar in the [commit workflows](https://github.com/Xpdustry/Distributor/actions/workflows/build.yml).
+1. Download the Distributor jar. Either the stable build from the [GitHub releases](https://github.com/Xpdustry/Distributor/releases) or snapshot build (unstable) with the latest experimental features from the [commit workflows](https://github.com/Xpdustry/Distributor/actions/workflows/build.yml).
 
 2. Place the jar in the mods directory of your server (`config/mods`).
 
-3. Start your server. This will create the necessary configuration files and download some runtime dependencies. This process requires an internet connection. If you do not have one on your server. Do the above steps with a server installed on a device that has access to internet and copy the contents of `config/mods/distributor-core` in your remote server.
+3. Start your server. This will create the necessary configuration files and download some runtime dependencies. This process requires an internet connection. If you do not have one on your current server. Do the above steps with a server installed on a device that has access to internet and copy the contents of `config/mods/distributor-core` in your server without internet.
 
 # Configuration
 
 Distributor has a simple configuration file located at `config/mods/distributor-core/config.properties` :
+
 | Key                                                   | Description                                                                                                                                                                                                                                                                                   | Default                                                                             |
 |-------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
 | `distributor.scheduler.workers`                       | The number of worker threads in the plugin scheduler.                                                                                                                                                                                                                                         | `-1` (a value below `1` tells distributor to calculate the ideal number of workers) |
