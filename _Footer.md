@@ -1,1 +1,1 @@
-Distributor plugin framework - © Xpdustry 2022
+Distributor plugin framework - © Xpdustry 2023
