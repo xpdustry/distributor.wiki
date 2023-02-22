@@ -1,18 +1,10 @@
 # Getting started
 
-If you haven't created your project yet, use [Xpdustry/TemplatePlugin](https://github.com/Xpdustry/TemplatePlugin) as template.
+In your project, add the following lines in your `build.gradle[.kts]` :
 
-If you already have a project, make sure you use the [shadow gradle plugin](https://imperceptiblethoughts.com/shadow/) to bundle your plugin and not doing it directly in the `jar` task such as
-
-```gradle
-task jar {
-    from {
-        configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
-    }
-}
-```
-
-Once you checked your project, let's grab the Distributor API by adding the following
+<details>
+<summary>Groovy</summary>
+<br>
 
 ```gradle
 repositories {
@@ -20,11 +12,29 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'fr.xpdustry:distributor-api:3.0.0-rc.2'
+    compileOnly 'fr.xpdustry:distributor-api:3.0.0'
 }
 ```
 
-Then, add Distributor plugin name in your plugin dependencies in the `plugin.json` file.
+</details>
+
+<details>
+<summary>Kotlin</summary>
+<br>
+
+```gradle.kts
+repositories {
+    maven("https://maven.xpdustry.fr/releases")
+}
+
+dependencies {
+    compileOnly("fr.xpdustry:distributor-api:3.0.0")
+}
+```
+
+</details>
+
+Then, add Distributor plugin name in your plugin dependencies in the `plugin.json` file :
 
 ```json
 {
@@ -35,3 +45,8 @@ Then, add Distributor plugin name in your plugin dependencies in the `plugin.jso
 ```
 
 Now, reload your project and you should be able to use the Distributor API.
+
+# Features
+
+TODO
+
