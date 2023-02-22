@@ -34,4 +34,17 @@ It's very simple, there are 2 main commands to do this :
 
 ## Note
 
-- The `name` argument of `permission player <name>` can accept the name of an online player or the uuid of an offline player.
+- The `name` argument of `permission player <name>` accepts the name of an online player but also the uuid of an offline player.
+
+# Validation
+
+To make sure the permission system is secure, Distributor uses a validation system with cached usids. 
+This prevents malicious players from stealing a uuid for getting the permissions bound to it.
+
+By default, Distributor validates players with an unknown uuid. But in some cases, you want to validate uuids with multiple usids.
+To do so
+
+TODO
+
+
+But you may have issues with players that have share their uuid across multiple devices, making only one of them valid
