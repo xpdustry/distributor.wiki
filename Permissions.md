@@ -41,10 +41,11 @@ It's very simple, there are 2 main commands to do this :
 To make sure the permission system is secure, Distributor uses a validation system with cached usids. 
 This prevents malicious players from stealing a uuid for getting the permissions bound to it.
 
-By default, Distributor validates players with an unknown uuid. But in some cases, you want to validate uuids with multiple usids.
-To do so
+By default, Distributor validates players with an unknown uuid. But in some cases, you want to validate uuids with multiple usids, such as players that have a shared uuid across multiple devices.
 
-TODO
+You can either use the command `identity validate <player>` (requires that the player is online) or use the API :
 
-
-But you may have issues with players that have share their uuid across multiple devices, making only one of them valid
+```java
+final MUUID muuid = /* player muuid (uuid + usid) */;
+DistributorProvider.get().getPlayerValidator().validate(muuid);
+```
