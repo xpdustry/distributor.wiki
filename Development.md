@@ -8,11 +8,11 @@ In your project, add the following lines in your `build.gradle[.kts]` :
 
 ```gradle
 repositories {
-    maven { url = uri('https://maven.xpdustry.fr/releases') }
+    maven { url = uri('https://maven.xpdustry.com/releases') }
 }
 
 dependencies {
-    compileOnly 'fr.xpdustry:distributor-api:3.0.0'
+    compileOnly 'fr.xpdustry:distributor-api:3.2.0'
 }
 ```
 
@@ -24,11 +24,11 @@ dependencies {
 
 ```gradle.kts
 repositories {
-    maven("https://maven.xpdustry.fr/releases")
+    maven("https://maven.xpdustry.com/releases")
 }
 
 dependencies {
-    compileOnly("fr.xpdustry:distributor-api:3.0.0")
+    compileOnly("fr.xpdustry:distributor-api:3.2.0")
 }
 ```
 
