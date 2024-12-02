@@ -1,6 +1,6 @@
 # Getting started
 
-In your project, add the following lines in your `build.gradle[.kts]` :
+First, you'll need to add the Xpdustry maven repository and the Distributor API to your build script :
 
 <details>
 <summary>Groovy</summary>
@@ -12,7 +12,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'fr.xpdustry:distributor-api:3.2.0'
+    compileOnly 'com.xpdustry:distributor-common-api:4.0.0'
 }
 ```
 
@@ -28,25 +28,18 @@ repositories {
 }
 
 dependencies {
-    compileOnly("fr.xpdustry:distributor-api:3.2.0")
+    compileOnly("com.xpdustry:distributor-common-api:4.0.0")
 }
 ```
 
 </details>
 
-Then, add Distributor plugin name in your plugin dependencies in the `plugin.json` file :
+Then, add Distributor API name in your plugin dependencies in the `plugin.json` file :
 
 ```json
 {
-  "dependencies": [
-    "distributor-core"
-  ]
+  "dependencies": [ "distributor-common" ]
 }
 ```
 
 Now, reload your project and you should be able to use the Distributor API.
-
-# Features
-
-TODO
-
