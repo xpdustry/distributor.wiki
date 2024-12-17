@@ -18,8 +18,8 @@ repositories {
 }
 
 dependencies {
-    compileOnly("com.xpdustry:distributor-common-$MODULE:$VERSION")
+    compileOnly("com.xpdustry:distributor-$MODULE:$VERSION")
 }
 ```
 
-Current modules are `api` and `permission-rank`.
+Current modules are `common-api` and `permission-rank`.
